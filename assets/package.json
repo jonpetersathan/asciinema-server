@@ -27,7 +27,7 @@
     "popper.js": "^1.14.3",
     "sass": "^1.59.2",
     "sass-loader": "^13.2.0",
-    "webpack": "^5.76.1",
+    "webpack": "^5.103.0",
     "webpack-cli": "^5.0.1"
   }
 }
